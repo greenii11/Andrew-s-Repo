@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>🔥 MEGA BLASTER COMPUTERS — THE LOUDEST DEALS ON EARTH 🔥</title>
+  <style>
+    :root{
+      --bg1:#ff00aa; --bg2:#00fff0; --bg3:#ffd500; --bg4:#8a2be2;
+      --ink:#0a0014; --neon1:#00ff85; --neon2:#ff006a; --neon3:#00b3ff; --neon4:#ffe600;
+      --card:#120018d0; --white:#fff; --black:#000;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; color:var(--white); background:#000;
+      font-family: "Comic Sans MS", "Impact", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      overflow-x:hidden; cursor: crosshair;
+      background: linear-gradient(120deg,var(--bg1),var(--bg2),var(--bg3),var(--bg4));
+      background-size: 400% 400%;
+      animation: rave 7s linear infinite;
+    }
+    @keyframes rave {0%{background-position:0% 50%} 50%{background-position:100% 50%} 100%{background-position:0% 50%}}
+
+    /* Global obnoxious neon glow */
+    .glow{ text-shadow: 0 0 10px var(--neon1), 0 0 20px var(--neon2), 0 0 40px var(--neon3), 0 0 80px var(--neon4); }
+    .stroke{ -webkit-text-stroke: 2px #000; text-shadow: 2px 2px 0 #000, -2px -2px 0 #000; }
+
+    header{
+      position:sticky; top:0; z-index:9999; backdrop-filter: blur(8px);
+      background:linear-gradient(90deg,#000a, #111a);
+      border-bottom: 6px dashed var(--neon2);
+    }
+    .brand{
+      display:flex; align-items:center; justify-content:center; gap:12px;
+      padding:10px 16px; letter-spacing:2px;
+    }
+    .logo{
+      width:64px; height:64px; border-radius:50%;
+      background: conic-gradient(from 0deg,var(--neon1),var(--neon2),var(--neon3),var(--neon4),var(--neon1));
+      animation: spin 2.5s linear infinite;
+      box-shadow: 0 0 20px var(--neon3), inset 0 0 14px #000;
+    }
+    @keyframes spin { to { transform: rotate(360deg) } }
+
+    h1{
+      margin:8px 0; font-size: clamp(28px, 6vw, 88px); text-align:center;
+      font-weight:900; line-height:1; transform:skew(-3deg);
+    }
+
+    .ticker{
+      white-space:nowrap; overflow:hidden; border-top:4px solid var(--neon1); border-bottom:4px solid var(--neon3);
+      background: repeating-linear-gradient(45deg,#111,#111 10px,#000 10px,#000 20px);
+      box-shadow: inset 0 0 20px #000;
+    }
+    .ticker p{ display:inline-block; padding:10px 24px; font-weight:800; animation: slide 20s linear infinite; }
+    @keyframes slide { from { transform: translateX(100vw) } to { transform: translateX(-200%) } }
+
+    .hero{
+      display:grid; place-items:center; text-align:center; padding: 32px 16px 10px;
+    }
+    .hero h2{ font-size: clamp(26px, 5.2vw, 72px); margin:0; }
+    .hero .sub{ font-size: clamp(16px, 2.2vw, 28px); opacity:.95; margin:10px 0 20px; }
+
+    .cta-row{ display:flex; gap:14px; flex-wrap:wrap; justify-content:center; margin:20px 0 10px; }
+    .btn{
+      border:4px solid var(--black); padding:14px 22px; font-weight:900; text-transform:uppercase;
+      border-radius:18px; background:linear-gradient(135deg,var(--neon4),var(--neon2));
+      color:#000; box-shadow: 0 12px 0 #000, 0 0 20px var(--neon4);
+      transform: translateY(0); transition: .05s; position:relative; overflow:hidden;
+      animation:pulse 1s infinite alternate;
+    }
+    .btn:hover{ transform: translateY(4px) rotate(-1deg); box-shadow: 0 6px 0 #000, 0 0 30px var(--neon1); }
+    @keyframes pulse { from{filter:saturate(150%)} to{filter:saturate(400%)} }
+    .btn::after{
+      content:"BUY NOW"; position:absolute; inset:0; display:grid; place-items:center;
+      color:#0009; font-size:12px; letter-spacing:6px; mix-blend-mode:color-dodge; animation:blink .5s infinite;
+    }
+    @keyframes blink{ 0%,60%{opacity:0} 61%,100%{opacity:.9} }
+
+    /* Spinny 3D showcase */
+    .wheel{ perspective:1000px; height:320px; width:min(92vw,840px); position:relative; margin:8px auto 0; }
+    .ring{
+      position:absolute; inset:0; transform-style:preserve-3d; animation: spin 12s linear infinite;
+    }
+    .card{
+      position:absolute; inset:auto; width:220px; height:140px; padding:10px; border-radius:16px;
+      background:linear-gradient(135deg,#222,#111); color:#fff; border:3px solid var(--neon3);
+      box-shadow:0 0 25px var(--neon3), inset 0 0 18px #000; display:grid; place-items:center; text-align:center;
+      transform-style:preserve-3d;
+    }
+    .card h3{margin:0; font-size:18px}
+    .card small{opacity:.9}
+    /* Position 8 cards around a circle */
+    .card:nth-child(1){ transform: rotateY(0deg) translateZ(380px) }
+    .card:nth-child(2){ transform: rotateY(45deg) translateZ(380px) }
+    .card:nth-child(3){ transform: rotateY(90deg) translateZ(380px) }
+    .card:nth-child(4){ transform: rotateY(135deg) translateZ(380px) }
+    .card:nth-child(5){ transform: rotateY(180deg) translateZ(380px) }
+    .card:nth-child(6){ transform: rotateY(225deg) translateZ(380px) }
+    .card:nth-child(7){ transform: rotateY(270deg) translateZ(380px) }
+    .card:nth-child(8){ transform: rotateY(315deg) translateZ(380px) }
+
+    /* Starbursts */
+    .burst{
+      position:absolute; right:6vw; top:1.2rem; z-index:2; transform: rotate(8deg);
+      background: radial-gradient(circle at 40% 40%, #fff 0 12%, var(--neon4) 12% 45%, var(--neon2) 45% 60%, #0000 60%);
+      width:120px; height:120px; filter: drop-shadow(0 0 20px var(--neon4));
+      animation: wobble 1.2s infinite ease-in-out;
+      clip-path: polygon(50% 0, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+    }
+    @keyframes wobble{ 0%{ transform:rotate(6deg) scale(1)} 50%{ transform:rotate(-6deg) scale(1.12)} 100%{ transform:rotate(6deg) scale(1)} }
+    .burst b{ position:absolute; inset:0; display:grid; place-items:center; font-size:18px; color:#000; text-align:center; font-weight:900; }
+
+    /* Product grid */
+    .wrap{ max-width:1200px; margin:0 auto; padding: 0 16px 80px; }
+    .grid{ display:grid; grid-template-columns: repeat(auto-fit,minmax(260px,1fr)); gap:18px; margin-top:24px; }
+    .pc{
+      background:linear-gradient(145deg, rgba(0,0,0,.8), rgba(30,0,35,.9));
+      border:5px ridge var(--neon1); border-radius:22px; padding:16px; position:relative; overflow:hidden;
+      box-shadow: 0 0 24px var(--neon1), inset 0 0 40px #000;
+      transform: skew(-1deg) rotate(-.2deg);
+    }
+    .pc:before{ content:"★"; position:absolute; font-size:120px; opacity:.06; right:-10px; top:-30px; transform: rotate(15deg); }
+    .pc h3{ margin:6px 0 6px; font-size:24px }
+    .pc .price{ font-size:28px; font-weight:900; color:var(--neon4); text-shadow:0 0 10px #000; }
+    .badges{ display:flex; gap:6px; flex-wrap:wrap; margin:6px 0 10px }
+    .tag{ background: linear-gradient(135deg,var(--neon2),var(--neon3)); color:#000; font-weight:900; padding:6px 10px; border-radius:999px; border:3px solid #000; box-shadow:0 4px 0 #000; }
+    ul{ margin:8px 0 14px; padding-left:18px; line-height:1.2 }
+
+    .buy{ display:flex; justify-content:space-between; align-items:center; gap:10px }
+    .buy .btn{ flex: 1 1 auto }
+    .tiny{ font-size:11px; opacity:.9 }
+
+    /* Reviews marquee */
+    .reviews{ margin:30px 0; padding:10px; border:6px double var(--neon3); background:#0009; }
+    .reviews .row{ white-space:nowrap; overflow:hidden }
+    .reviews .row p{ display:inline-block; margin:0; padding: 6px 24px; animation: slide 28s linear infinite; }
+
+    /* Footer */
+    footer{ background:#000c; padding:20px; border-top:5px solid var(--neon2); text-align:center; font-weight:800 }
+
+    /* Media tweaks */
+    @media (max-width:600px){
+      .burst{ display:none }
+      .wheel{ height:260px }
+      .card{ width:180px; height:120px }
+    }
+
+    /* Accessibility (ironically): */
+    :focus-visible{ outline: 4px dashed var(--neon4); outline-offset:4px }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo" aria-hidden="true"></div>
+      <h1 class="glow stroke">MEGA BLASTER COMPUTERS — TOO FAST, TOO GLORIOUS</h1>
+    </div>
+    <div class="ticker" aria-label="Scrolling deals">
+      <p>🚨 FREE RGB WITH EVERY THING • 9999% MORE FPS* • 0% APR (IF YOUR DOG APPROVES) • LIMITED TIME: BUY 3 GET 7 🚨</p>
+    </div>
+  </header>
+
+  <section class="hero">
+    <span class="burst"><b>🔥LIMITED!🔥</b></span>
+    <h2 class="glow">LATEST RIGS & SPECS YOU CAN (BARELY) HANDLE</h2>
+    <p class="sub">Hand‑forged by caffeinated gremlins. Benchmarked with pure thunder. Absolutely unnecessary, aggressively shiny.</p>
+    <div class="cta-row">
+      <a class="btn" href="#shop" aria-label="Jump to products">Shop The Chaos</a>
+      <a class="btn" href="#newsletter" aria-label="Jump to newsletter">Give Me Coupons!!!</a>
+    </div>
+
+    <div class="wheel" aria-hidden="true">
+      <div class="ring">
+        <div class="card"><div>
+          <h3>HyperBlaze X9000</h3>
+          <small>Ryzen™ 9 9xxx • RTX 5090 • 64GB DDR5</small>
+        </div></div>
+        <div class="card"><div>
+          <h3>ThunderFury Z13</h3>
+          <small>Intel® i9 15xxx • RTX 5080 • 4TB Gen5</small>
+        </div></div>
+        <div class="card"><div>
+          <h3>NebulaBook Pro 16</h3>
+          <small>Ryzen™ 7 • Radeon 8900M • Mini‑LED</small>
+        </div></div>
+        <div class="card"><div>
+          <h3>PixelPounder S</h3>
+          <small>i7 14xxx • RTX 4070 • 32GB DDR5</small>
+        </div></div>
+        <div class="card"><div>
+          <h3>RGBasaurus REX</h3>
+          <small>Everything RGB • All of it</small>
+        </div></div>
+        <div class="card"><div>
+          <h3>CloudCruncher</h3>
+          <small>EPYC-ish • 128GB • 10GbE (why not)</small>
+        </div></div>
+        <div class="card"><div>
+          <h3>TinyTerror Nano</h3>
+          <small>AM5 APU • ITX • Screams quietly</small>
+        </div></div>
+        <div class="card"><div>
+          <h3>Desk Dominator</h3>
+          <small>i5 • GTX?! • Budget banger</small>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+  <main id="shop" class="wrap">
+    <div class="grid">
+      <!-- Product 1 -->
+      <article class="pc">
+        <h3 class="glow">HyperBlaze X9000 (Flagship Desktop)</h3>
+        <div class="badges">
+          <span class="tag">NEW</span><span class="tag">WATER‑COOLED</span><span class="tag">4K/8K/INFINITE</span>
+        </div>
+        <ul>
+          <li>CPU: AMD Ryzen™ 9 9xxx (16C/32T) @ up to 5.9GHz* (with enough caffeine)</li>
+          <li>GPU: NVIDIA® GeForce RTX™ 5090 24GB — Melts polygons for breakfast</li>
+          <li>Memory: 64GB DDR5‑7200 CL34 (unreasonably speedy)</li>
+          <li>Storage: 4TB PCIe Gen5 NVMe + 8TB RGB HDD (it’s faster if it glows)</li>
+          <li>Cooling: Custom loop w/ 360mm rad + unicorn tears</li>
+        </ul>
+        <div class="buy">
+          <div class="price">$5,999.97*</div>
+          <a class="btn" href="#">Add 2 To Cart</a>
+        </div>
+        <p class="tiny">*Numbers may be exaggerated for dramatic effect. But like… it’s fast.</p>
+      </article>
+
+      <!-- Product 2 -->
+      <article class="pc">
+        <h3 class="glow">ThunderFury Z13 (Creator Beast)</h3>
+        <div class="badges">
+          <span class="tag">STUDIO</span><span class="tag">QUIET(ISH)</span><span class="tag">PCIe 5</span>
+        </div>
+        <ul>
+          <li>CPU: Intel® Core™ i9‑15xxx (24 cores of ✨)</li>
+          <li>GPU: GeForce RTX™ 5080 20GB — AI, Ray‑Tracing, Laser Ponies</li>
+          <li>Memory: 96GB DDR5 — because tabs</li>
+          <li>Storage: 2×4TB PCIe Gen5 NVMe in RAID0 (YOLO)</li>
+          <li>Ports: Thunderbolt‑like things, probably too many USBs</li>
+        </ul>
+        <div class="buy">
+          <div class="price">$4,299.99</div>
+          <a class="btn" href="#">Explode Wallet</a>
+        </div>
+      </article>
+
+      <!-- Product 3 -->
+      <article class="pc">
+        <h3 class="glow">NebulaBook Pro 16 (Portable Power)</h3>
+        <div class="badges">
+          <span class="tag">MINI‑LED</span><span class="tag">240Hz</span><span class="tag">METAL</span>
+        </div>
+        <ul>
+          <li>CPU: Ryzen™ 7
+          <li>GPU: Radeon RX 8900M 16GB</li>
+          <li>Memory: 32GB LPDDR5X</li>
+          <li>Display: 16" 2560×1600 Mini‑LED @ 240Hz (retinas will party)</li>
+          <li>Battery: Yes. Also RGB.</li>
+        </ul>
+        <div class="buy">
+          <div class="price">$2,399.00</div>
+          <a class="btn" href="#">Add To Lap</a>
+        </div>
+      </article>
+
+      <!-- Product 4 -->
+      <article class="pc">
+        <h3 class="glow">RGBasaurus REX (The Light Pollution One)</h3>
+        <div class="badges">
+          <span class="tag">AURA</span><span class="tag">IQ RGB</span><span class="tag">NEON</span>
+        </div>
+        <ul>
+          <li>CPU: Something powerful, definitely</li>
+          <li>GPU: Also powerful, unquestionably</li>
+          <li>Memory: 48GB DDR5 (rainbow‑synced)</li>
+          <li>Cooling: 14 fans, each named Gary</li>
+          <li>Bonus: Adds +10 FPS per sticker</li>
+        </ul>
+        <div class="buy">
+          <div class="price">$3,149.49</div>
+          <a class="btn" href="#">Glow Harder</a>
+        </div>
+      </article>
+
+      <!-- Product 5 -->
+      <article class="pc">
+        <h3 class="glow">TinyTerror Nano (ITX Trouble)</h3>
+        <div class="badges">
+          <span class="tag">SMOL</span><span class="tag">LOUD</span><span class="tag">CUTE</span>
+        </div>
+        <ul>
+          <li>APU: AMD AM5 APU w/ RDNA graphics</li>
+          <li>Memory: 32GB DDR5‑6400</li>
+          <li>Storage: 2TB NVMe + inexplicable 256GB USB that came free</li>
+          <li>Wi‑Fi: 7 (go faster stripes included)</li>
+          <li>Case: Smaller than your cable management</li>
+        </ul>
+        <div class="buy">
+          <div class="price">$1,099.95</div>
+          <a class="btn" href="#">Pint‑Sized Chaos</a>
+        </div>
+      </article>
+
+      <!-- Product 6 -->
+      <article class="pc">
+        <h3 class="glow">Desk Dominator (Budget Banger)</h3>
+        <div class="badges">
+          <span class="tag">VALUE</span><span class="tag">1080p ELITE</span><span class="tag">UPGRADE READY</span>
+        </div>
+        <ul>
+          <li>CPU: Intel® Core™ i5 (competent and proud)</li>
+          <li>GPU: A card that games. Nicely.</li>
+          <li>Memory: 16GB DDR5</li>
+          <li>Storage: 1TB NVMe + room for dreams</li>
+          <li>Extras: Free sticker sheet (adds 12 skill points)</li>
+        </ul>
+        <div class="buy">
+          <div class="price">$899.00</div>
+          <a class="btn" href="#">Budget? Never Heard Of It</a>
+        </div>
+      </article>
+    </div>
+
+    <section class="reviews" aria-label="Customer shouts">
+      <div class="row">
+        <p>★★★★★ — "I clicked buy and my house gained Wi‑Fi 7." — Taylor</p>
+        <p>★★★★★ — "Fans named Gary? Sold." — Jordan</p>
+        <p>★★★★★ — "Too many frames. Send help." — Alex</p>
+        <p>★★★★★ — "RGB cured my Monday." — Sam</p>
+      </div>
+    </section>
+
+    <section id="newsletter" class="pc">
+      <h3 class="glow">Newsletter (We Yell In Your Inbox)</h3>
+      <p>Drop your email for <b>exclusive chaos coupons</b>, launch parties, and glitter‑grade news.</p>
+      <form onsubmit="alert('🎉 THANK YOU! Prepare your wallet.'); return false;">
+        <label>Email: <input required type="email" placeholder="you@fastmail.zzz" style="padding:10px;border:3px solid #000;border-radius:10px;font-weight:800"></label>
+        <button class="btn" type="submit">Scream Subscribe</button>
+      </form>
+      <p class="tiny">We will never sell your data.* *Except to the RGB gremlins; they only accept vibes.</p>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> Mega Blaster Computers — Terms of Excess • Warranties void if you stop having fun.
+  </footer>
+
+  <script>
+    // Chaotic floating emoji confetti
+    const EMOJIS = ["💥","🤖","⚡","🔥","🖥️","🎉","✨","🚀","🧃","🦄","🌈"]; 
+    function popEmoji(){
+      const e = document.createElement('div');
+      e.textContent = EMOJIS[Math.floor(Math.random()*EMOJIS.length)];
+      e.style.position='fixed';
+      e.style.left = Math.random()*100+'vw';
+      e.style.top = '110vh';
+      e.style.fontSize = (32+Math.random()*48)+'px';
+      e.style.transition='transform 5s linear, opacity 5s linear';
+      e.style.zIndex = 9999;
+      document.body.appendChild(e);
+      requestAnimationFrame(()=>{
+        e.style.transform = `translateY(-120vh) rotate(${(Math.random()*720-360)}deg)`;
+        e.style.opacity = 0;
+      });
+      setTimeout(()=>e.remove(),5200);
+    }
+    setInterval(popEmoji, 400);
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
