@@ -1,0 +1,4 @@
+# Jellyfin runtime data (don't commit these)
+config/
+cache/
+media/

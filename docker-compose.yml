@@ -1,0 +1,21 @@
+version: "3.8"
+
+services:
+  jellyfin:
+    image: jellyfin/jellyfin:latest
+    container_name: jellyfin
+    restart: unless-stopped
+    network_mode: host
+    volumes:
+      - ./config:/config
+      - ./cache:/cache
+      - ./media/movies:/media/movies:ro
+      - ./media/shows:/media/shows:ro
+      - ./media/music:/media/music:ro
+    environment:
+      - JELLYFIN_PublishedServerUrl=http://localhost:8096
+    # Optional: hardware acceleration (uncomment the section for your GPU)
+    # devices:
+    #   - /dev/dri:/dev/dri   # Intel/AMD GPU (VAAPI)
+    # devices:
+    #   - /dev/nvidia0:/dev/nvidia0  # NVIDIA GPU
